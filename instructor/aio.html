@@ -378,7 +378,7 @@
         
 <section id="aio-introduction"><p>Content from <a href="introduction.html">Introduction</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-15 |
 
         <a href="https://github.com/KUBDatalab/R_web_scraping/edit/main/episodes/introduction.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <p>Estimated time: <i aria-hidden="true" data-feather="clock"></i> 12 minutes</p>
@@ -472,7 +472,7 @@ any links that you are not going to use.
  -->
 </section></section><section id="aio-Scraping_tables_on_a_page"><p>Content from <a href="Scraping_tables_on_a_page.html">Scraping tables on a page</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-15 |
 
         <a href="https://github.com/KUBDatalab/R_web_scraping/edit/main/episodes/Scraping_tables_on_a_page.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -610,6 +610,15 @@ scraped webpage.</p>
 <span>  <span class="fu">html_table</span><span class="op">(</span>fill <span class="op">=</span> <span class="cn">TRUE</span>, convert <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span></code></pre>
 </div>
 <div class="codewrapper">
+<h3 class="code-label">WARNING<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
+</h3>
+<pre class="warning" tabindex="0"><code>Warning: The `fill` argument of `html_table()` is deprecated as of rvest 1.0.0.
+ℹ An improved algorithm fills by default so it is no longer needed.
+This warning is displayed once per session.
+Call `lifecycle::last_lifecycle_warnings()` to see where this warning was
+generated.</code></pre>
+</div>
+<div class="codewrapper">
 <h3 class="code-label">ERROR<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="error" tabindex="0"><code>Error:
@@ -618,7 +627,7 @@ scraped webpage.</p>
 <p>Now we have an object with the tables, which is a list. Each table is
 a separate element in the list. However, we want all the tables to be
 merged into one dataframe. To do this we use <code>bind_rows</code></p>
-<div class="codewrapper sourceCode" id="cb10">
+<div class="codewrapper sourceCode" id="cb11">
 <h3 class="code-label">R<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="downlit sourceCode r">
@@ -641,7 +650,7 @@ the new column X3. Then we need to remove the percentage sign from
 column X2. Lastly, to make sure that the X2 column can be used for
 calculations, we trim any unintended whitespace with
 <code>str_trim</code>.</p>
-<div class="codewrapper sourceCode" id="cb12">
+<div class="codewrapper sourceCode" id="cb13">
 <h3 class="code-label">R<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="downlit sourceCode r">
@@ -659,7 +668,7 @@ calculations, we trim any unintended whitespace with
 <p>Now that we have scraped and cleaned our data, we need to tell R that
 it should use the Danish format for numbers, date format, and use the
 time zone for Copenhagen</p>
-<div class="codewrapper sourceCode" id="cb14">
+<div class="codewrapper sourceCode" id="cb15">
 <h3 class="code-label">R<i aria-hidden="true" data-feather="chevron-left"></i><i aria-hidden="true" data-feather="chevron-right"></i>
 </h3>
 <pre class="downlit sourceCode r">
@@ -678,7 +687,7 @@ any links that you are not going to use.
 </div>
 </section></section><section id="aio-scraping_tables_on_multiple_pages_with_predictable_URLS"><p>Content from <a href="scraping_tables_on_multiple_pages_with_predictable_URLS.html">Scraping tables on multiple pages with predictable URLs</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-15 |
 
         <a href="https://github.com/KUBDatalab/R_web_scraping/edit/main/episodes/scraping_tables_on_multiple_pages_with_predictable_URLS.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -935,7 +944,7 @@ any links that you are not going to use.
 </div>
 </section></section><section id="aio-scraping_tables_on_pages_with_unpredictable_URLs"><p>Content from <a href="scraping_tables_on_pages_with_unpredictable_URLs.html">Scraping tables on pages with unpredictable URLs</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-15 |
 
         <a href="https://github.com/KUBDatalab/R_web_scraping/edit/main/episodes/scraping_tables_on_pages_with_unpredictable_URLs.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1226,7 +1235,7 @@ any links that you are not going to use.
 </div>
 </section></section><section id="aio-paragraph"><p>Content from <a href="paragraph.html">Scraping text and headers</a></p>
 <hr>
-<p>Last updated on 2026-12-08 |
+<p>Last updated on 2026-12-15 |
 
         <a href="https://github.com/KUBDatalab/R_web_scraping/edit/main/episodes/paragraph.Rmd" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 <div class="text-end">
@@ -1528,7 +1537,7 @@ any links that you are not going to use.
         <p>Materials licensed under <a href="LICENSE.html">CC-BY 4.0</a> by the authors</p>
 
         <p>Template licensed under <a href="https://creativecommons.org/licenses/by-sa/4.0/" class="external-link">CC-BY 4.0</a> by <a href="https://carpentries.org/" class="external-link">The Carpentries</a></p>
-        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.21.2" class="external-link">sandpaper (0.21.2)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.8.0" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/1.1.4" class="external-link">varnish (1.1.4)</a></p>
+        <p>Built with <a href="https://github.com/carpentries/sandpaper/tree/0.21.3" class="external-link">sandpaper (0.21.3)</a>, <a href="https://github.com/carpentries/pegboard/tree/0.8.0" class="external-link">pegboard (0.8.0)</a>, and <a href="https://github.com/carpentries/varnish/tree/1.1.4" class="external-link">varnish (1.1.4)</a></p>
 		</div>
 		</footer>
 </div> <!-- / div.container -->
@@ -1551,8 +1560,8 @@ any links that you are not going to use.
   "url": "https://KUBDatalab.github.io/R_web_scraping/instructor/aio.html",
   "identifier": "https://KUBDatalab.github.io/R_web_scraping/instructor/aio.html",
   "dateCreated": "2024-10-14",
-  "dateModified": "2026-12-08",
-  "datePublished": "2026-12-08"
+  "dateModified": "2026-12-15",
+  "datePublished": "2026-12-15"
 }
 
   </script><script>
