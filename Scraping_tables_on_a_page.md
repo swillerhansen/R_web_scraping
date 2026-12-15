@@ -91,6 +91,14 @@ tabeller <-
   html_table(fill = TRUE, convert = FALSE)
 ```
 
+``` warning
+Warning: The `fill` argument of `html_table()` is deprecated as of rvest 1.0.0.
+ℹ An improved algorithm fills by default so it is no longer needed.
+This warning is displayed once per session.
+Call `lifecycle::last_lifecycle_warnings()` to see where this warning was
+generated.
+```
+
 ``` error
 Error:
 ! object 'dat' not found
